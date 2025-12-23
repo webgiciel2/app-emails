@@ -8,7 +8,7 @@ use Symfony\Component\Mime\Address;
 use Symfony\Bridge\Twig\Mime\TemplatedEmail;
 use Symfony\Component\Mime\Exception\RfcComplianceException;
 
-class EmailHelper
+class AppEmails
 {
     private MailerInterface $mailer;
     private LoggerInterface $logger;

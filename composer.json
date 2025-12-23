@@ -1,5 +1,5 @@
 {
-    "name": "webgiciel2/email-helper-bundle",
+    "name": "webgiciel2/app-emails-bundle",
     "description": "Bundle Symfony simple pour envoyer des emails templatés avec PJ et logging",
     "type": "symfony-bundle",
     "license": "MIT",
