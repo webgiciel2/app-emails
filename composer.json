@@ -12,7 +12,7 @@
     },
     "autoload": {
         "psr-4": {
-            "Webgiciel2\\EmailHelperBundle\\": "src/"
+            "Webgiciel2\\AppEmailsBundle\\": "src/"
         }
     }
 }
